@@ -50,6 +50,10 @@ A growing cybersecurity portfolio featuring practical Python tools, SOC investig
 
 ## Portfolio Links
 
+- [NEXUS — Systems Integration](https://github.com/Archulet50/NEXUS)
+- [Project NOMAD — Infrastructure and Recovery](https://github.com/Archulet50/Project-NOMAD)
+- [GRC — Technical Security Assessment](https://github.com/Archulet50/GRC-Technical-Security-Assessment)
+
 - [SOC Analyst Portfolio](https://github.com/Archulet50/soc-analyst-portfolio)
 - [SOC Analyst Starter Kit](https://github.com/Archulet50/SOC-Analyst-Starter-Kit)
 - [Archuleta Cyber Labs](https://github.com/Archulet50/archuleta-cyber-labs)
