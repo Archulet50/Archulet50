@@ -31,13 +31,14 @@ My primary focus areas include:
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### CyberLab
-
-A growing cybersecurity portfolio featuring practical Python tools, SOC investigations, packet analysis, detection engineering, and security automation.
-
-👉 https://github.com/Archulet50/CyberLab
+| Project | Focus |
+| --- | --- |
+| [NEXUS](https://github.com/Archulet50/NEXUS) | Independent systems integration, knowledge management and operational resilience |
+| [Project NOMAD](https://github.com/Archulet50/Project-NOMAD) | Linux infrastructure, offline resources and recovery investigation |
+| [CyberLab](https://github.com/Archulet50/CyberLab) | Practical Python tools, SOC investigations, packet analysis, detection engineering and security automation |
+| [GRC Technical Security Assessment](https://github.com/Archulet50/GRC-Technical-Security-Assessment) | Fictional small-business risk assessment using NIST CSF 2.0 (in development) |
 
 ---
 
